@@ -1,0 +1,7 @@
+[project]
+name = "mytool"
+version = "0.1.0"
+dependencies = ["typer", "requests"]
+
+[project.scripts]
+github-activity = "github.cli:main"
